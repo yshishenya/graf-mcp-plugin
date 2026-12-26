@@ -1,6 +1,6 @@
 {
   "name": "graf",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Read-only access to your GRAF meeting summaries, transcripts, and full-text search via OAuth MCP.",
   "author": {
     "name": "GRAF",
