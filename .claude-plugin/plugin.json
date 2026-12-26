@@ -1,24 +1,38 @@
 {
   "name": "graf",
-  "version": "1.0.1",
-  "description": "Read-only access to your GRAF meeting summaries, transcripts, and full-text search via OAuth MCP.",
+  "version": "1.0.2",
+  "description": "Turn bot-free meeting recordings into searchable AI memory for Claude Code, Cowork, and Claude. GRAF captures calls in Zoom, Google Meet, Microsoft Teams, Telegram, and Yandex Telemost on macOS and Windows with zero bots joining your call, producing speaker-attributed transcripts and structured summaries. Bundles the official read-only OAuth 2.1 MCP server with meeting-summary and search-decisions skills. New to GRAF? Try 7 days free with no card required via Homepage. / Запись и расшифровка звонков без ботов: итоги, задачи и поиск цитат с таймкодами.",
   "author": {
-    "name": "GRAF",
+    "name": "2BRAIN.PRO",
     "url": "https://rec.2brain.pro"
   },
-  "homepage": "https://rec.2brain.pro/help/mcp",
+  "homepage": "https://rec.2brain.pro",
+  "documentationUrl": "https://rec.2brain.pro/help/mcp",
+  "supportUrl": "https://rec.2brain.pro/help/mcp",
   "privacyPolicyUrl": "https://rec.2brain.pro/privacy#privacy-ai-agents",
+  "termsOfServiceUrl": "https://rec.2brain.pro/terms",
   "repository": "https://github.com/yshishenya/graf-mcp-plugin",
   "license": "MIT",
+  "category": "productivity",
   "keywords": [
     "graf",
     "meetings",
+    "meeting-notes",
+    "call-recorder",
+    "transcription",
     "transcripts",
     "summaries",
-    "mcp"
+    "action-items",
+    "zoom",
+    "google-meet",
+    "teams",
+    "telegram",
+    "bot-free",
+    "mcp",
+    "встречи",
+    "расшифровка",
+    "итоги",
+    "транскрибация"
   ],
-  "displayName": "GRAF",
-  "documentationUrl": "https://rec.2brain.pro/help/mcp",
-  "supportUrl": "https://rec.2brain.pro/help/mcp",
-  "termsOfServiceUrl": "https://rec.2brain.pro/terms"
+  "displayName": "GRAF"
 }
