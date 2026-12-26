@@ -16,5 +16,9 @@
     "transcripts",
     "summaries",
     "mcp"
-  ]
+  ],
+  "displayName": "GRAF",
+  "documentationUrl": "https://rec.2brain.pro/help/mcp",
+  "supportUrl": "https://rec.2brain.pro/help/mcp",
+  "termsOfServiceUrl": "https://rec.2brain.pro/terms"
 }
