@@ -1,10 +1,14 @@
 # GRAF
 
-Official read-only plugin for **GRAF**, a bot-free meeting capture and transcription workspace for macOS and Windows that turns calls in Zoom, Google Meet, Microsoft Teams, and Telegram into structured summaries and speaker-attributed transcripts.
+Official read-only plugin for **GRAF**, a meeting capture and transcription workspace for macOS and Windows that turns calls in Zoom, Google Meet, Microsoft Teams, and Telegram into structured summaries and speaker-attributed transcripts.
 
 ## По-русски (ГРАФ)
 
 Официальный плагин GRAF с доступом только на чтение по OAuth 2.1: читайте итоги встреч, задачи и расшифровки по спикерам с таймкодами прямо в Claude.
+
+## Participant Notice & Consent
+
+Before recording begins in the separate GRAF desktop app, a built-in recording notice and consent step (and GRAF Terms of Service, Section 5) requires the user to clearly inform all meeting participants that the call is being recorded and obtain their consent. Recording starts only on explicit user action and displays a persistent visible recording indicator for the entire duration of the call.
 
 ## Included Tools (Read-Only)
 
