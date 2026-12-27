@@ -1,6 +1,6 @@
 {
   "name": "graf",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Turn bot-free meeting recordings into searchable AI memory for Claude Code, Cowork, and Claude. GRAF captures calls in Zoom, Google Meet, Microsoft Teams, Telegram, and Yandex Telemost on macOS and Windows with zero bots joining your call, producing speaker-attributed transcripts and structured summaries. Bundles the official read-only OAuth 2.1 MCP server with meeting-summary and search-decisions skills. New to GRAF? Try 7 days free with no card required via Homepage. / Запись и расшифровка звонков без ботов: итоги, задачи и поиск цитат с таймкодами.",
   "author": {
     "name": "2BRAIN.PRO",
@@ -13,7 +13,7 @@
   "termsOfServiceUrl": "https://rec.2brain.pro/terms",
   "repository": "https://github.com/yshishenya/graf-mcp-plugin",
   "license": "MIT",
-  "category": "productivity",
+  "categories": ["productivity", "communication"],
   "keywords": [
     "graf",
     "meetings",
