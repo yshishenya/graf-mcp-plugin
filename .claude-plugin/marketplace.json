@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Official GRAF MCP plugin for bot-free meeting summaries, speaker-attributed transcripts, and cross-meeting search in English and Russian.",
-    "version": "1.0.2"
+    "version": "1.0.3"
   },
   "plugins": [
     {
@@ -14,7 +14,7 @@
       "source": "./",
       "category": "productivity",
       "description": "Turn bot-free meeting recordings into searchable AI memory for Claude Code, Cowork, and Claude. GRAF captures calls in Zoom, Google Meet, Microsoft Teams, Telegram, and Yandex Telemost on macOS and Windows with zero bots joining your call, producing speaker-attributed transcripts and structured summaries. Bundles the official read-only OAuth 2.1 MCP server with meeting-summary and search-decisions skills. New to GRAF? Try 7 days free with no card required via Homepage. / Запись и расшифровка звонков без ботов: итоги, задачи и поиск цитат с таймкодами.",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "author": {
         "name": "2BRAIN.PRO",
         "url": "https://rec.2brain.pro"
